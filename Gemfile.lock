@@ -153,6 +153,7 @@ GEM
     marcel (1.1.0)
     matrix (0.4.3)
     mini_mime (1.1.5)
+    mini_portile2 (2.8.9)
     minitest (5.26.0)
     msgpack (1.8.0)
     net-imap (0.5.12)
@@ -170,6 +171,9 @@ GEM
       net-protocol
     net-ssh (7.3.0)
     nio4r (2.7.4)
+    nokogiri (1.18.10)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
     nokogiri (1.18.10-x64-mingw-ucrt)
       racc (~> 1.4)
     nokogiri (1.18.10-x86_64-linux-gnu)
@@ -298,6 +302,8 @@ GEM
       fugit (~> 1.11.0)
       railties (>= 7.1)
       thor (>= 1.3.1)
+    sqlite3 (2.7.4)
+      mini_portile2 (~> 2.8.0)
     sqlite3 (2.7.4-x64-mingw-ucrt)
     sqlite3 (2.7.4-x86_64-linux-gnu)
     sshkit (1.24.0)
@@ -313,6 +319,7 @@ GEM
     tailwindcss-rails (4.3.0)
       railties (>= 7.0.0)
       tailwindcss-ruby (~> 4.0)
+    tailwindcss-ruby (4.1.13)
     tailwindcss-ruby (4.1.13-x64-mingw-ucrt)
     tailwindcss-ruby (4.1.13-x86_64-linux-gnu)
     thor (1.4.0)
@@ -347,6 +354,7 @@ GEM
     zeitwerk (2.7.3)
 
 PLATFORMS
+  ruby
   x64-mingw-ucrt
   x86_64-linux
 
